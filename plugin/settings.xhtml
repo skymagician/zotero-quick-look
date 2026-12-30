@@ -1,0 +1,77 @@
+<vbox id="quick-look-settings" onload="Zotero_Preferences.QuickLook.init(this)">
+  <vbox class="main-section">
+    <hbox align="center" style="margin-bottom: 8px">
+      <label id="ql-language-label" control="ql-language"/>
+      <menulist id="ql-language" native="true" style="min-width: 11em">
+        <menupopup>
+          <menuitem id="ql-follow" value="auto"/>
+          <menuitem label="English" value="en"/>
+          <menuitem label="简体中文" value="zh"/>
+        </menupopup>
+      </menulist>
+    </hbox>
+    <groupbox aria-labelledby="ql-window">
+      <label><html:h2 id="ql-window"/></label>
+      <hbox align="center" style="gap: 6px">
+        <label control="ql-width" id="ql-width-label"/>
+        <html:input id="ql-width" type="number" min="540" max="16384" style="width: 6em"/>
+        <label value="pt" style="margin-inline-end: 14px"/>
+        <label control="ql-height" id="ql-height-label"/>
+        <html:input id="ql-height" type="number" min="380" max="16384" style="width: 6em"/>
+        <label value="pt"/>
+      </hbox>
+      <description id="ql-auto" style="opacity: 0.8; margin-block: 4px 10px"/>
+      <hbox align="center">
+        <label id="ql-position-label" control="ql-position"/>
+        <menulist id="ql-position" native="true" style="min-width: 10em">
+          <menupopup>
+            <menuitem id="ql-left" value="left"/>
+            <menuitem id="ql-center" value="center"/>
+            <menuitem id="ql-right" value="right"/>
+          </menupopup>
+        </menulist>
+      </hbox>
+      <checkbox id="ql-remember" native="true" style="margin-top: 8px"/>
+      <hbox align="center" class="indented-pref">
+        <label id="ql-saved" flex="1"/>
+        <button id="ql-forget"/>
+      </hbox>
+    </groupbox>
+    <groupbox aria-labelledby="ql-appearance">
+      <label><html:h2 id="ql-appearance"/></label>
+      <hbox align="center" style="margin-bottom: 6px">
+        <label id="ql-theme-label" control="ql-theme"/>
+        <menulist id="ql-theme" native="true" style="min-width: 11em">
+          <menupopup>
+            <menuitem id="ql-system" value="system"/>
+            <menuitem id="ql-light" value="light"/>
+            <menuitem id="ql-dark" value="dark"/>
+          </menupopup>
+        </menulist>
+      </hbox>
+      <hbox align="center" style="margin-bottom: 6px">
+        <label id="ql-sidebar-label" control="ql-sidebar"/>
+        <menulist id="ql-sidebar" native="true" style="min-width: 10em">
+          <menupopup>
+            <menuitem id="ql-visible" value="show"/>
+            <menuitem id="ql-hidden" value="hide"/>
+          </menupopup>
+        </menulist>
+      </hbox>
+      <hbox align="center" style="margin-bottom: 6px">
+        <label id="ql-sidebarKey-label" control="ql-sidebarKey"/>
+        <menulist id="ql-sidebarKey" native="true" style="min-width: 7em">
+          <menupopup>
+            <menuitem id="ql-noKey" value="off"/>
+          </menupopup>
+        </menulist>
+      </hbox>
+      <checkbox id="ql-fitWidth" native="true"/>
+      <checkbox id="ql-frosted" native="true"/>
+      <description id="ql-hint" style="opacity: 0.8; margin-block: 8px"/>
+    </groupbox>
+    <hbox align="center" pack="end">
+      <button id="ql-reset"/>
+    </hbox>
+  </vbox>
+</vbox>

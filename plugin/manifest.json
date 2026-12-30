@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Quick Look",
+  "version": "1.8.0",
+  "description": "Press Space to preview attachments and notes on macOS.",
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "applications": {
+    "zotero": {
+      "id": "space-preview@zoteroquicklook.local",
+      "update_url": "https://github.com/skymagician/zotero-quick-look/releases/latest/download/updates.json",
+      "strict_min_version": "7.0",
+      "strict_max_version": "11.0.*"
+    }
+  },
+  "author": "skymagician",
+  "homepage_url": "https://github.com/skymagician/zotero-quick-look"
+}
