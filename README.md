@@ -4,11 +4,7 @@
 
 Select a paper or a note in Zotero on your Mac and press **Space**. Use **↑ ↓** to skim the next items in your library while the same preview window stays open. Press **Space** again to close it.
 
-| A PDF with synchronized thumbnails | A child note in dark mode |
-| :---: | :---: |
-| [![Light PDF preview showing the page counter, thumbnails and Open With button](docs/pdf.png)](docs/pdf.png) | [![Dark note preview with a citation, quotation, list and table](docs/note.png)](docs/note.png) |
-
-*Both examples use the same fictional field report. Select either image for a larger view.*
+![Pressing the down arrow twice previews three PDFs in the same window. Space closes the preview.](docs/quick-look.gif)
 
 ## Install on macOS
 
@@ -23,6 +19,12 @@ Select a paper or a note in Zotero on your Mac and press **Space**. Use **↑ �
 ## Try it with one paper
 
 Select an article with a PDF, a supplement and a note. The main PDF usually opens first. Press **]** to jump to the supplement and **]** again to read the note. The counter at the left of the toolbar opens a menu of everything in the selection. You can also expand the article and press Space on just the note.
+
+| A PDF with synchronized thumbnails | A child note in dark mode |
+| :---: | :---: |
+| [![Light PDF preview showing the page counter, thumbnails and Open With button](docs/pdf.png)](docs/pdf.png) | [![Dark note preview with a citation, quotation, list and table](docs/note.png)](docs/note.png) |
+
+*Both examples use the same fictional field report. Select either image for a larger view.*
 
 | Control | What it does |
 | --- | --- |
