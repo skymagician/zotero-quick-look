@@ -18,9 +18,20 @@
 
 选中一条带正文 PDF、补充材料和子笔记的文献，按空格打开正文。按一次 `]` 切到补充材料，再按一次就能读笔记。也可以展开文献，选中其中一条笔记直接按空格。
 
-| 浅色 PDF 与同步缩略图 | 深色模式下的子笔记 |
-| :---: | :---: |
-| [![PDF 预览](docs/pdf.png)](docs/pdf.png) | [![带引文、列表和表格的笔记预览](docs/note.png)](docs/note.png) |
+<table>
+  <thead>
+    <tr>
+      <th width="50%">PDF 与同步缩略图</th>
+      <th width="50%">深色模式下的子笔记</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" align="center" valign="top"><a href="docs/pdf.png"><img src="docs/pdf.png" width="100%" alt="浅色模式下的 PDF 预览与同步缩略图"></a></td>
+      <td width="50%" align="center" valign="top"><a href="docs/note.png"><img src="docs/note.png" width="100%" alt="带引文、列表和表格的笔记预览"></a></td>
+    </tr>
+  </tbody>
+</table>
 
 *两张图使用同一份虚构的示例报告。点击图片可查看大图。*
 

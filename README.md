@@ -20,9 +20,20 @@ Select a paper or a note in Zotero on your Mac and press **Space**. Use **â†‘ â†
 
 Select an article with a PDF, a supplement and a note. The main PDF usually opens first. Press **]** to jump to the supplement and **]** again to read the note. The counter at the left of the toolbar opens a menu of everything in the selection. You can also expand the article and press Space on just the note.
 
-| A PDF with synchronized thumbnails | A child note in dark mode |
-| :---: | :---: |
-| [![Light PDF preview showing the page counter, thumbnails and Open With button](docs/pdf.png)](docs/pdf.png) | [![Dark note preview with a citation, quotation, list and table](docs/note.png)](docs/note.png) |
+<table>
+  <thead>
+    <tr>
+      <th width="50%">PDF with synced thumbnails</th>
+      <th width="50%">Child note in dark mode</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" align="center" valign="top"><a href="docs/pdf.png"><img src="docs/pdf.png" width="100%" alt="Light PDF preview showing the page counter, thumbnails and Open With button"></a></td>
+      <td width="50%" align="center" valign="top"><a href="docs/note.png"><img src="docs/note.png" width="100%" alt="Dark note preview with a citation, quotation, list and table"></a></td>
+    </tr>
+  </tbody>
+</table>
 
 *Both examples use the same fictional field report. Select either image for a larger view.*
 
