@@ -21,14 +21,14 @@
 <table>
   <thead>
     <tr>
-      <th width="50%">PDF 与同步缩略图</th>
-      <th width="50%">深色模式下的子笔记</th>
+      <th width="50%">浅色 PDF 预览</th>
+      <th width="50%">深色笔记预览</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td width="50%" align="center" valign="top"><a href="docs/pdf.png"><img src="docs/pdf.png" width="100%" alt="浅色模式下的 PDF 预览与同步缩略图"></a></td>
-      <td width="50%" align="center" valign="top"><a href="docs/note.png"><img src="docs/note.png" width="100%" alt="带引文、列表和表格的笔记预览"></a></td>
+      <td width="50%" align="center" valign="top"><a href="docs/note.png"><img src="docs/note.png" width="100%" alt="深色模式下带引文、列表和表格的子笔记预览"></a></td>
     </tr>
   </tbody>
 </table>
